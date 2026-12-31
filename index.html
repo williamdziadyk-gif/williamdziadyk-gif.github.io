@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>William Dziadyk portfolio</title>
+<meta name="description" content="Mechanical design portfolio: Formula SAE suspension, FEA, vehicle dynamics software and driver-in-the-loop simulation.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&family=Figtree:wght@500&family=Gabarito:wght@700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#1a1415;--soft:#5d5355;--alt:#f3f0ef;--line:#ddd6d5;--red:#c8102e;--mark:#c8102e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Rubik,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.num b{font-family:Rubik,Arial,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+a{color:inherit}a:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
+img{display:block;width:100%;height:auto}
+nav{position:sticky;top:0;z-index:2;background:#1a1415;color:#fff;display:flex;gap:26px;overflow-x:auto;padding:0 max(5vw,16px);font-weight:500;font-size:16px}
+nav a{flex:none;text-decoration:none;line-height:48px}nav .wd{align-self:center;line-height:28px;padding:0 9px;border:2px solid #fff;font:700 18px/28px Rubik,Arial,sans-serif;letter-spacing:.04em}nav .wd:hover{background:#fff;color:#1a1415;text-decoration:none!important}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+header{position:relative;background:#d2eeff;color:#1a1415}header>div{position:absolute;z-index:1;inset:0 auto auto 0;padding:2.4vw 0 0 max(5vw,16px);width:58%}
+header img{height:auto}
+h1{font-size:clamp(42px,5.6vw,112px);font-weight:700}
+header p{font-size:clamp(16px,1.45vw,27px);line-height:1.45;font-weight:500;max-width:42em;margin:.9vw 0 .3vw}
+.links{display:flex;flex-wrap:wrap;gap:10px 24px;font-weight:600}.links a{padding:8px 0;text-underline-offset:5px;overflow-wrap:anywhere}
+section{padding:clamp(40px,6vw,84px) max(5vw,16px)}.group section:nth-of-type(odd){background:var(--alt)}
+.in{max-width:1240px;margin:auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px clamp(28px,4vw,64px);align-items:start}
+h2{font-size:clamp(32px,3.6vw,46px);font-weight:700}
+.txt .when{color:var(--soft);margin:8px 0 22px;font-weight:500}
+h3{font-size:21px;margin:20px 0 4px}.txt p{margin:0;max-width:38em}.txt p+p{margin-top:10px}.txt ul{margin:8px 0;padding-left:1.2em;max-width:38em}.txt li{margin:4px 0}
+.num{display:flex;flex-wrap:wrap;gap:18px 32px;margin-top:28px;border-top:3px solid var(--mark);padding-top:16px}
+.num div{flex:1 1 120px;font-size:15px;line-height:1.35;color:var(--soft)}
+.num b{display:block;font-size:36px;font-weight:700;color:var(--mark);margin-bottom:5px;white-space:nowrap}
+.pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+figure{margin:0}figure.w{grid-column:1/-1}
+figcaption{font-size:15px;line-height:1.4;color:var(--soft);margin-top:8px}
+.in>.pics{grid-template-columns:minmax(0,1fr)}
+.row{max-width:1240px;margin:36px auto 0;gap:24px;grid-template-columns:repeat(6,minmax(0,1fr))}.row figure{grid-column:span 3}.row figure.t{grid-column:span 2}.row figure.w{grid-column:1/-1}
+.row img{aspect-ratio:4/3;object-fit:cover}.row .w img{aspect-ratio:auto}.row .c img{object-fit:contain;background:#fff}
+.tag{display:inline-block;margin-left:8px;padding:1px 10px;border:2px solid var(--mark);color:var(--mark);font-weight:600;font-size:15px}
+.drop{max-width:1240px;margin:36px auto 0;border-top:2px solid var(--ink)}.drop+.drop{margin-top:28px}
+summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;align-items:center;padding:16px 0;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+summary h3{margin:0;font-size:28px}summary span{grid-row:2;color:var(--soft)}summary::after{content:"+";grid-area:1/2/3/3;font:600 40px/1 Rubik,Arial,sans-serif;color:var(--mark)}[open]>summary::after{content:"\2212"}
+summary:hover h3{text-decoration:underline;text-underline-offset:5px}summary:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
+.group>summary{padding:30px max(5vw,16px);background:var(--red);color:#fff}.group+.group>summary{border-top:3px solid var(--bg)}
+.group>summary>*{max-width:1240px}.group>summary h2{font-size:clamp(36px,4.4vw,58px)}.group>summary span{color:#fff;font-size:18px}.group>summary::after{color:#fff;font-size:64px}.group>summary:hover h2{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:8px}.group>summary:focus-visible{outline-offset:-6px;outline-color:#fff}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:20px 40px;padding-top:6px}.cols h3{margin-top:0}.drop .row{margin-top:28px}
+figcaption b{color:var(--ink)}
+@media screen{.js .deck{height:calc(100vh + var(--n)*50vh)}.js .deck .row{position:sticky;top:48px;margin-top:0;height:calc(100vh - 48px);display:grid;grid-template-columns:minmax(0,1fr);align-content:center;counter-reset:s}
+.js .deck figure{grid-area:1/1;counter-increment:s;display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,300px);gap:40px;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}.js .deck figure[data-on]{opacity:1;visibility:visible}
+.js .deck img{max-height:calc(100vh - 130px)}.js .deck figcaption{margin:0;font-size:18px;line-height:1.5}.js .deck figcaption b{display:block;font:700 34px/1.1 Rubik,Arial,sans-serif;margin:6px 0 8px}.js .deck figcaption::before{content:"Step " counter(s);color:var(--mark);font-weight:600}
+.js .deck .row::after{content:"";grid-area:2/1;height:4px;margin-top:18px;background:linear-gradient(var(--mark),var(--mark)) 0/calc(var(--p)*100%) 100% no-repeat var(--line)}}
+@media screen and (max-width:820px){.js .deck figure{grid-template-columns:minmax(0,1fr);gap:16px;align-items:start}.js .deck figcaption{min-height:9em}}
+@media(prefers-reduced-motion:reduce){.js .deck figure{transition:none}}
+#jigs .row img{aspect-ratio:1.18}@media screen and (min-width:1000px){#arb .cols{display:block;columns:2;column-gap:40px}#arb .cols>div{break-inside:avoid;padding-bottom:20px}#kinematics .cols{display:block;columns:2;column-gap:40px}#kinematics .cols>div{break-inside:avoid;padding-bottom:20px}#kinematics .cols>div:nth-child(3){break-before:column}}@media screen{#sim .num b{font-size:36px}}.side{display:grid;grid-template-columns:1.15fr 1fr;gap:20px;align-items:center}.side figcaption{margin:0}@media(max-width:480px){.side{display:block}.side figcaption{margin-top:8px}}#arb .row img{aspect-ratio:auto}@media screen and (max-width:600px){#arb .row .w img{aspect-ratio:1.55;object-fit:cover;object-position:0 0}}
+.bars{font-size:15px}.bars .r{display:grid;grid-template-columns:7em 1fr;gap:12px;align-items:center;margin:10px 0}
+.track{height:26px;position:relative;background:var(--alt)}.group section:nth-of-type(odd) .track{background:var(--bg)}
+.track i{position:absolute;inset:0 auto 0 0;background:var(--mark)}
+.track span{position:absolute;top:1px;font-weight:600;padding-left:8px}
+.more{max-width:1240px;margin:28px auto 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 24px}
+.more h3{margin-top:14px}.more p{margin:4px 0 0;font-size:16px}
+footer{background:#1a1415;color:#fff;padding:clamp(36px,5vw,64px) max(5vw,16px)}footer h2{margin-bottom:12px}
+footer>div{max-width:1240px;margin:auto}
+@media(max-width:1000px){.more{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:820px){.in{grid-template-columns:minmax(0,1fr)}header>div{position:static;width:auto;padding:32px 16px 20px}header p{font-size:18px;margin:14px 0 10px}header img{aspect-ratio:3/2;object-fit:cover;object-position:50% 100%}}
+@media(max-width:600px){.row{gap:20px}.row figure,.row figure.t{grid-column:1/-1}summary h3{font-size:24px}}@media(max-width:480px){.pics,.more{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media screen{
+nav{position:sticky;top:10px;width:fit-content;max-width:calc(100% - 24px);margin:10px auto 0;padding:0 22px 0 8px;border-radius:99px;gap:22px;box-shadow:0 4px 18px #0002}
+nav .wd{border-radius:99px;padding:0 12px}
+header{margin-top:-58px}header>div{padding-top:max(64px,4.6vw)}header p{line-height:1.36;margin-block:.5vw 0}header .links a{padding:5px 0}
+img{border-radius:22px}header img{border-radius:0}.row img,.row .c img{border-radius:22px}
+.track,.track i{border-radius:99px}.track{height:28px;overflow:hidden}.track i{border-radius:99px}
+.tag{border-radius:99px;padding:2px 14px}
+summary::after{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;font-size:34px!important;line-height:1!important;padding-bottom:4px}
+.js .deck img{max-height:calc(100vh - 200px)}.js .deck .row::after{height:10px;border-radius:99px}
+.js .deck .row::before{content:"Keep scrolling \2193";grid-area:2/1;place-self:start center;z-index:1;margin:2px 0 -16px;padding:10px 20px;border-radius:99px;background:var(--ink);color:#fff;font-weight:600;font-size:16px;line-height:1.3;white-space:nowrap;box-shadow:0 4px 18px #0003;opacity:0;transform:translateY(10px);transition:opacity .3s,transform .3s;pointer-events:none}.js .deck[data-hint] .row::before{opacity:1;transform:none;animation:nudge 1.4s ease-in-out .3s infinite}@media screen and (max-width:820px) and (max-height:700px){.js .deck figcaption{font-size:16px;line-height:1.4}}@keyframes nudge{50%{transform:translateY(6px)}}@media(prefers-reduced-motion:reduce){.js .deck[data-hint] .row::before{animation:none}}
+@media(max-width:820px){nav{margin-inline:12px}header>div{padding:78px 20px 18px}}
+@media(max-width:600px){summary::after{width:44px;height:44px}img,.row img,.row .c img{border-radius:16px}}
+h1{font-weight:800;letter-spacing:-.035em;font-size:clamp(40px,5.3vw,104px)}h2{font-weight:800;letter-spacing:-.03em}h3{font-weight:700;font-size:19px}
+nav{background:#fff;color:#1a1415;font-family:Figtree,Arial,sans-serif}nav .wd{background:#1a1415;color:#fff;border-color:#1a1415;font-family:Gabarito,Arial,sans-serif}nav .wd:hover{background:var(--red);border-color:var(--red);color:#fff}
+header{margin-inline:12px;border-radius:40px;overflow:hidden;margin-top:-54px;top:4px}
+section{margin:14px 12px;border-radius:40px}#lead{padding-block:clamp(48px,6vw,90px)}
+.num{border:0;padding-top:6px}.num b{font-size:50px;font-weight:800;letter-spacing:-.04em}
+.group>summary{position:relative;margin:14px 12px;border-radius:40px;border:0!important;padding:44px max(5vw,28px);overflow:hidden;background:var(--red)}
+#dynamics>summary{background:#1a1415}
+.group>summary::after{background:#fff;color:#1a1415}
+.drop{border:0;background:#fff;border-radius:28px;padding:8px 28px;margin-top:28px}.drop+.drop{margin-top:14px}.drop[open]{padding-bottom:28px}.group section:nth-of-type(even) .drop{background:var(--alt)}
+.drop summary::after{background:var(--red);color:#fff}
+.tag{background:var(--red);color:#fff}
+footer{background:#1a1415;margin:14px 12px 12px;border-radius:40px}
+@media(max-width:820px){header,section,footer,.group>summary{border-radius:28px}.drop{padding-inline:18px}}
+header img{border-radius:0!important}
+@media(min-width:821px) and (max-width:1100px){header>div{position:static;width:auto;padding:80px 32px 20px}header p{font-size:18px;margin:12px 0 8px}h1{font-size:60px}header img{aspect-ratio:3/2;object-fit:cover;object-position:50% 100%}}
+}
+#rocker-results .in{display:block}#rocker-results .cols{align-items:start}#rocker-results .row img{aspect-ratio:auto;height:auto;width:100%;border-radius:12px}#rocker-results .runs{grid-template-columns:repeat(4,minmax(0,1fr))}#rocker-results .plots{grid-template-columns:minmax(0,1fr);max-width:680px}#rocker-results .row figure{grid-column:auto}#rocker-results figcaption b{display:block}@media screen and (max-width:700px){#rocker-results .runs{grid-template-columns:repeat(2,minmax(0,1fr))}#rocker-results .plots{grid-template-columns:minmax(0,1fr)}}
+@page{size:13.333in 7.5in;margin:0}
+@media print{
+:root{color-scheme:light!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+nav{display:none}body{font-size:12.6px;line-height:1.42}
+section{min-height:7.5in;break-after:page}header{height:7.5in;break-after:page;overflow:hidden}
+header>div{position:absolute;width:7.7in;padding:.2in 0 0 .65in}h1{font-size:44px}header p{font-size:14px;line-height:1.32;margin:4px 0 0}header .links a{padding:2px 0}header img{height:7.5in;aspect-ratio:auto;object-fit:cover;object-position:50% 100%}
+section{padding:.5in .65in;display:flex;flex-direction:column;justify-content:center}
+.in{width:100%;max-width:none;margin:0;grid-template-columns:4.3fr 7fr;gap:.45in}.more{width:100%;max-width:none;margin:22px 0 0;grid-template-columns:repeat(4,1fr)}.more p{font-size:13px}
+h2{font-size:34px}.txt .when{margin:5px 0 12px}h3{font-size:17px;margin:12px 0 2px}.num{margin-top:16px;padding-top:11px;gap:10px 18px}.num b{font-size:28px}.num div{font-size:12px;flex:1 1 90px}
+figcaption,.bars{font-size:12px;margin-top:5px}.in .pics img{width:auto;max-width:100%;max-height:5.6in}
+#lead .in .pics img{max-height:none}#sim .in .pics{gap:10px}#sim .in .pics img{max-height:2.85in}
+.row{max-width:none;margin:.2in 0 0;gap:12px 16px}.row figure,.row figure.t{grid-column:span 2}.row img,.row .w img{aspect-ratio:auto;height:2.2in}.row .w img{object-fit:contain;object-position:left}
+section:has(>.row){display:grid;grid-template-columns:4.3fr 7fr;grid-template-rows:auto auto;gap:.16in .45in;align-content:center}section:has(>.row)>.in{display:contents}section:has(>.row) .txt{grid-row:1/3;align-self:center}section:has(>.row)>.row{margin:0;grid-column:2;width:100%}section:has(>.row)>.row figure{grid-column:span 3}
+section#rocker{display:grid;grid-template-columns:4.3fr 3.6fr 3.6fr;grid-template-rows:auto auto auto;gap:.13in .18in;align-content:center}#rocker .in,#rocker .in .pics,#rocker .deck,#rocker .row{display:contents}#rocker .txt{grid-row:1/4;align-self:center;padding-right:.2in}#rocker .in .pics figure{grid-column:auto}#rocker .in .pics img{max-height:none;height:1.75in;width:auto}#rocker h2{font-size:26px}#rocker .txt{font-size:11.8px;line-height:1.4}#rocker h3{margin-top:9px}#rocker .txt p+p{margin-top:5px}#rocker .num{margin-top:11px}#rocker .row figure{grid-column:auto}#rocker .row img{height:1.24in;width:auto}
+#arb>.in{display:block;grid-row:1/3;align-self:center}#arb .txt{padding:0}#arb .cols{grid-template-columns:1fr;gap:6px;margin:8px 0 0}#arb h2{font-size:27px}#arb .txt{font-size:11.4px;line-height:1.36}section#arb{grid-template-rows:auto auto}#arb>.row{grid-row:1/3;align-self:center}#arb .row img{height:auto;width:100%}section#arb>.row figure.w{grid-column:1/-1}section#arb>.row{gap:8px 16px}#arb figcaption{margin-top:3px;font-size:10.5px}#arb .row figure:nth-child(-n+2) img{height:1.8in;object-fit:cover}#arb .row .w img{height:1.85in;width:auto}#arb .row figure:nth-child(n+4) img{height:1.75in;width:auto}#arb .num{margin:10px 0 0}#cad .in .pics img{max-height:4.2in}#cad .in .side{grid-template-columns:auto 2.6in;justify-content:start}#cad .in .side img{max-height:1.65in;width:auto}#tabs .in .pics img{max-height:3.4in}section#jigs{display:flex}#jigs>.in{display:grid;grid-template-columns:4.3fr 7fr}#jigs .txt{align-self:start;padding:0}#jigs>.row{margin-top:.25in}#jigs .row img{height:4.1in;width:auto;max-width:100%;aspect-ratio:auto}
+section#rocker-results{display:block;padding-top:.42in}#rocker-results .cols{grid-template-columns:repeat(3,1fr)}#rocker-results .row,section#rocker-results>.row{margin:.12in auto 0;width:100%}section#rocker-results>.row figure{grid-column:auto}#rocker-results h2{font-size:27px}section#rocker-results>.runs{max-width:9.2in}section#rocker-results>.plots{max-width:4.4in}
+section:has(.drop){display:block;padding-bottom:0}section:has(.drop)>.in{min-height:6.5in;align-content:center;align-items:center}
+.drop,.drop+.drop{max-width:none;margin:0;border:0;break-before:page;break-inside:avoid;height:7.48in;padding-top:.5in}summary{padding:0 0 10px}summary h3{font-size:30px}summary::after{display:none}.cols{gap:10px 28px}.cols h3{margin:0 0 2px}
+#arms .drop[open]:nth-of-type(1){display:block}#arms .drop:nth-of-type(1) .cols{float:left;width:3.6in;grid-template-columns:1fr;gap:16px}#arms .drop:nth-of-type(1) .row{margin:0 0 0 4in;gap:14px 16px}#arms .drop:nth-of-type(1) .row figure{grid-column:span 3}#arms .drop:nth-of-type(1) img{height:2.45in;width:100%}#arms .drop:nth-of-type(2) img{height:2.5in}
+#sim .drop .row figure{grid-column:span 3}#sim .drop:nth-of-type(1) img{height:3.4in}#sim .drop:nth-of-type(2) .row figure{grid-column:span 2}#sim .drop:nth-of-type(2) .row .w{grid-area:1/1/3/5}#sim .drop:nth-of-type(2) img{height:1.52in}#sim .drop:nth-of-type(2) .w img{height:auto}#sim .drop:nth-of-type(2) .row img[src*=ggv]{height:2.05in;object-position:50% 45%}#sim .drop:nth-of-type(2) .row img[src*=ucr04]{height:1.15in}
+.group>summary{display:none}.group section{position:relative}.group section::before{position:absolute;top:.2in;left:.65in;font-weight:600;font-size:12px;color:var(--red)}#mechanical section::before{content:"Mechanical"}#dynamics section::before{content:"Vehicle dynamics"}
+.pics img,.more img{border-radius:12px}#lead img{border-radius:12px 12px 12px 3px}.num{border:0!important;padding-top:0!important}h1,h2,.num b{font-weight:800;letter-spacing:-.03em}.tag{border-radius:99px;background:var(--red);color:#fff}.track,.track i{border-radius:99px}
+footer{display:none}#more{break-after:auto}}
+.fos{border-collapse:collapse;width:100%;max-width:620px;margin:20px 0 26px;font-size:15px;line-height:1.4}.fos th,.fos td{text-align:left;padding:7px 14px 7px 0;border-bottom:1px solid #ddd}.fos td+td{font-weight:600}@media print{.fos{font-size:10.5px;margin:10px 0 8px}.fos th,.fos td{padding:2px 10px 2px 0}}@media screen and (min-width:821px){#jigs .row{grid-template-columns:1.18fr 1.18fr .8fr}#jigs .row figure{grid-column:auto}#jigs .row .b img{aspect-ratio:.8}}@media print{#jigs>.row{grid-template-columns:1.18fr 1.18fr .8fr}#jigs>.row figure{grid-column:auto!important}#jigs>.row img{width:100%;height:auto}}.drop .cols p+h3{margin-top:16px}@media print{.drop .cols p+h3{margin-top:9px}}#arb .num{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}@media print{#arb .num div{font-size:10.5px;line-height:1.25}#arb .num{gap:12px}}#kinematics .row img{aspect-ratio:.96}#kinematics .row .mr img{aspect-ratio:auto}#kinematics .row .aero img{aspect-ratio:auto}@media screen and (min-width:601px){#kinematics .row{grid-template-columns:repeat(10,minmax(0,1fr))}#kinematics .row figure{grid-column:span 5}#kinematics .row .mr{grid-column:span 6}#kinematics .row .aero{grid-column:span 4}}
+@media print{#kinematics .cols{font-size:11.5px;line-height:1.36}#kinematics h2{font-size:30px}#kinematics>.in{display:block;grid-row:1/3;align-self:center}#kinematics .txt{padding:0}#kinematics .cols{grid-template-columns:1fr;gap:8px;margin:10px 0 0}#kinematics>.row{grid-row:1/3;align-self:center}#kinematics .row{grid-template-columns:repeat(10,minmax(0,1fr));gap:10px 16px}#kinematics .row figure{grid-column:span 5}#kinematics .row .mr{grid-column:span 6}#kinematics .row .aero{grid-column:span 4}#kinematics .row .aero img{height:2.6in}#kinematics .row img{height:2.6in;width:auto;aspect-ratio:auto}#kinematics .row .mr img{height:2.6in}#kinematics .num{margin:10px 0 0}}#tool .pics .num{margin-top:0}
+@media screen and (max-width:600px){#tool .num b{font-size:32px}}
+</style>
+<script>addEventListener("beforeprint",()=>document.querySelectorAll("details").forEach(d=>d.open=true))
+addEventListener("DOMContentLoaded",()=>{try{if(frameElement&&frameElement.id==="frame")return}catch{}
+const show=h=>{let e=h.length>1&&document.getElementById(h.slice(1));if(!e)return;for(let d=e.closest("details");d;d=d.parentElement.closest("details"))d.open=true;e.scrollIntoView()};
+addEventListener("hashchange",()=>show(location.hash));document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;try{history.pushState(null,"",location.pathname+location.search);e.preventDefault()}catch{}show(a.getAttribute("href"))});show(location.hash);if(location.hash)try{history.replaceState(null,"",location.pathname+location.search)}catch{}
+const D=[...document.querySelectorAll(".deck")];if(!D.length)return;document.documentElement.classList.add("js");
+const go=()=>D.forEach(d=>{const F=[...d.querySelectorAll("figure")];d.style.setProperty("--n",F.length);const b=d.getBoundingClientRect(),p=Math.max(0,Math.min(1,(48-b.top)/(b.height-innerHeight+48)));d.style.setProperty("--p",p);const i=Math.min(F.length-1,Math.floor(p*F.length));F.forEach((f,k)=>f.toggleAttribute("data-on",k===i))});
+let T;const hint=()=>{D.forEach(d=>d.removeAttribute("data-hint"));clearTimeout(T);T=setTimeout(()=>D.forEach(d=>{const b=d.getBoundingClientRect();d.toggleAttribute("data-hint",b.height>0&&b.top<innerHeight*.4&&b.bottom>innerHeight+8)}),1800)};
+addEventListener("scroll",hint,{passive:true});addEventListener("scroll",go,{passive:true});addEventListener("resize",go);document.addEventListener("toggle",go,true);go()})</script></head><body>
+<nav aria-label="Projects"><a class="wd" href="#top" aria-label="WD, back to top">WD</a><a href="#lead">Leadership</a><a href="#mechanical">Mechanical</a><a href="#dynamics">Vehicle dynamics</a><a href="#more">More</a><a href="#contact">Contact</a></nav>
+<header id="top"><div><h1>William Dziadyk</h1>
+<p>Hi! I'm a mechanical engineering student at the University of Calgary. I do vehicle dynamics, kinematic design and mechanical design of suspension, and lead the 10-person Suspension and Vehicle Dynamics subteam at UCalgary Racing. We compete in Formula Hybrid + Electric and FSAE.</p>
+<div class="links"><a href="mailto:william.dziadyk@ucalgary.ca">william.dziadyk@ucalgary.ca</a><a href="https://www.linkedin.com/in/william-dziadyk-14462b372/">LinkedIn</a></div></div>
+<img src="img/cover-sky.jpg" alt="William driving the red and black number 93 UCR-03 Formula SAE car past a wheat field"></header>
+<main>
+<section id="lead"><div class="in"><div class="txt"><h2>Leading the subteam</h2><p class="when">June 2026 to present</p>
+<p>I lead 10 people in Suspension and Vehicle Dynamics, across kinematics, mechanical design, simulation and testing. I also train new members in SOLIDWORKS, 2D drawings, tolerancing, FEA and design for manufacturing.</p>
+<h3>Projects I've directed</h3><p>Carbon fibre control arms, steel and carbon fibre two-force links in both turnbuckle and shim styles, the mechanical design of the anti-roll bar mounting systems, front axle heave brace, rear rocker, pickup tabs, jigs, and tensile testing of heat-treated 4130 steel.</p></div>
+<div class="pics"><figure class="w"><img src="img/team.jpg" alt="Suspension and Vehicle Dynamics members standing behind the number 93 car with one member seated in it"></figure></div></div></section>
+<details class="group" id="mechanical"><summary><h2>Mechanical</h2><span>Control arms, anti-roll bars, pickup tabs, welding jigs, CAD and moving assemblies, and topology optimizing a front rocker</span></summary>
+<section id="arms"><div class="in"><div class="txt"><h2>Steel control arms</h2><p class="when">UCR-04, fall 2026</p>
+<h3>Problem</h3><p>The UCR-03 control arms were far overdesigned, with a safety factor of 13, because the loads they were sized for had been worked out incorrectly. UCR-04 needed lighter arms, designed for the load cycles they see over 1000 km of driving rather than a single static load case.</p>
+<h3>What I did</h3><p>I did all the CAD, FEA and hand calculations. I wrote a simple 6x6 quasi-static solver in MATLAB that takes real track data and finds the correct load in every member, assuming each one is a two-force link. It showed we could take out a lot of mass and still keep a high safety factor.</p>
+<h3>Result</h3><p>The arms are 45% lighter than UCR-03's and still beat every safety factor target for yield, buckling and fatigue.</p>
+<div class="num"><div><b>45%</b>lighter than the UCR-03 control arms</div><div><b>2.2</b>lowest safety factor, down from 13 on UCR-03</div></div></div>
+<div class="pics"><figure class="w"><img src="img/arm.jpg" alt="CAD of steel upper and lower control arms joined to an upright inside a wheel and tire"><figcaption>Front upper and lower steel control arms</figcaption></figure></div></div>
+<details class="drop"><summary><h3>Theoretical setup</h3><span>Loads, load cycles, 6x6 statics and validation</span></summary>
+<div class="txt cols"><div><h3>Loads from track data</h3><p>I built a g-g envelope from four UCR-03 IMU logs. It shows how hard the car really corners, brakes and accelerates.</p><h3>Load cycles</h3><p>I counted how often the car really hits each load to set the cycle count for fatigue over 1000 km.</p></div>
+<div><h3>6x6 statics</h3><p>I wrote a MATLAB solver to run around that envelope. At each point it treats the suspension corner as a rigid body held by six two-force links, and solves the 6x6 equilibrium matrix for the force in each one.</p></div>
+<div><h3>Checked in SOLIDWORKS</h3><p>I validated the solver's control arm loads against SOLIDWORKS. I applied a known force at the outboard upright and compared the reaction loads in the upper control arm and pushrod. They matched to within about ±20 N.</p></div></div>
+<div class="pics row">
+<figure class="c"><img src="img/gg.jpg" alt="g-g scatter plot of logged acceleration with envelope line"><figcaption>g-g envelope from UCR-03 track data</figcaption></figure>
+<figure class="c"><img src="img/link-model.jpg" alt="3D line plot of the six front left suspension links and their end points"><figcaption>The six UCR-04 front left links in my MATLAB force solver</figcaption></figure>
+<figure class="c"><img src="img/link-forces.jpg" alt="Four plots of control arm link force around the g-g envelope"><figcaption>Front left link forces around the envelope</figcaption></figure>
+<figure class="c"><img src="img/load-cycles.jpg" alt="Bar charts of load cycles in 1000 km by load case and by peak g"><figcaption>Load cycles over 1000 km, scaled up from 51.2 km of UCR-03 logs, for the fatigue check</figcaption></figure>
+</div></details>
+<details class="drop"><summary><h3>Mechanical design</h3><span>Tubes, welds, waterjet eyelets, FEA and jigs</span></summary>
+<div class="txt cols"><div><h3>Tubes and welds</h3><p>I used the link forces to size every tube for yield, buckling and fatigue over 1000 km of driving.</p><p>I calculated the welds by hand, using the bead size of our current welds. At the pushrod tabs, I used the polar moment of inertia of the weld beads to find the stress from transverse loading. Where the tubes join the eyelets, I calculated the shear stress in the welds.</p></div>
+<div><h3>Eyelets and tabs</h3><p>The outboard eyelets and pushrod tabs are made only from waterjet-cut sheet metal. I sized the lugs by hand and checked them with FEA, then added cutouts where the stress was low. The internal corners have the same waterjet reliefs as my <a href="#tabs">pickup tabs</a>, so the parts always fit together.</p></div>
+<div><h3>Bearing swaging jig</h3><p>I also designed the jig for swaging the bearing into the UCR-03 rear upper control arm. It keeps the bearing race aligned along its axis so the swage is secure and uniform around the full circumference.</p></div></div>
+<table class="fos"><thead><tr><th>Failure mode</th><th>Lowest safety factor</th><th>Target</th></tr></thead><tbody><tr><td>Yield, tension and compression</td><td>2.2</td><td>1.5</td></tr><tr><td>Buckling</td><td>3.4</td><td>2</td></tr><tr><td>Fatigue, 1000 km</td><td>2.73</td><td>2</td></tr><tr><td>Lugs</td><td>2.48</td><td>2</td></tr><tr><td>Welds</td><td>2.72</td><td>2</td></tr></tbody></table>
+<div class="pics row">
+<figure class="t"><img src="img/eyelet.jpg" alt="CAD of a flat slotted eyelet plate with a bearing and two curved pushrod tabs slotted into it"><figcaption>Outboard eyelet and pushrod tabs, made only from waterjet-cut sheet metal</figcaption></figure>
+<figure class="t"><img src="img/arm-fea.jpg" alt="Coloured FEA factor of safety plot of a control arm outboard end with two pushrod tabs"><figcaption>FEA factor of safety plot of an early iteration</figcaption></figure>
+<figure class="t c"><img src="img/jig.jpg" alt="Flat fixture block with angled channels and pockets"><figcaption>Bearing swaging jig I designed for the UCR-03 rear upper control arm</figcaption></figure>
+</div></details>
+</section>
+<section id="arb"><div class="in"><div class="txt"><h2>Anti-roll bar material and geometry selection</h2><p class="when">UCR-04, 2026</p>
+<div class="num"><div><b>2.3°</b>body roll before the rear bar yields at 450 MPa. The car only reaches 1.5°</div><div><b>1.5</b>safety factor at 450 MPa, in the stiffest hole</div><div><b>2.7</b>safety factor with our heat-treated 4130, at 800 MPa</div></div></div>
+<div class="txt cols"><div><h3>Problem</h3><p>The <a href="#kinematics">kinematic design</a> sets how far each bar twists as the car rolls. The bars still had to give the roll stiffness we wanted at each axle, stay below yield and weigh as little as possible.</p></div>
+<div><h3>Geometry</h3><p>A bar's torsional stiffness is GJ/L, so I set it with the polar moment of inertia (J) and the kinematic length (L). Each lever arm has three hole positions. A shorter arm twists the bar more for the same roll, so one bar covers a wide range of stiffness.</p></div>
+<div><h3>Material</h3><p>We compared 7075-T6 aluminum, 4130 steel and heat-treated 4130. Aluminum's shear modulus (G) is about a third of steel's, so a small steel bar can be as stiff as an aluminum bar with three times the J. Heat treating steel raises its yield strength but not its stiffness, so the bar can twist further before it yields.</p></div>
+<div><h3>Testing</h3><p>I led tensile tests on 4130 specimens to check how reliably we can quench and temper it to a higher yield strength while keeping the same modulus of elasticity, so the bar still gives the roll stiffness we want. The tests showed we can reliably reach about 800 MPa, up from 450 MPa. That raises the safety factor from 1.5 to 2.7, above our target of 2.</p></div>
+<div><h3>Result</h3><p>I chose the lightest bar that gave each axle the right stiffness. The front is solid 3/8 in 7075-T6 and the rear is 3/8 in heat-treated 4130 tube. I sized them in the anti-roll bar page I developed for our VD Tool, which I built with AI tools.</p></div></div></div>
+<div class="pics row">
+<figure><img src="img/arb-front.jpg" alt="CAD of the front anti-roll bar running across the frame, with a drilled lever arm and gold hex drop link at its end"><figcaption>Front bar, in solid 7075-T6</figcaption></figure>
+<figure><img src="img/arb-rear.jpg" alt="CAD of the rear anti-roll bar across the back of the frame, with a lever arm at each end and long gold drop links up to the rockers"><figcaption>Rear bar, in heat-treated 4130 tube</figcaption></figure>
+<figure class="w"><img src="img/arb-bar.jpg" alt="VD Tool page with the rear bar's material, size, cross-section, lever arm holes and motion ratio in roll"><figcaption>The rear bar in the VD Tool: material, cross-section, hole positions and motion ratio</figcaption></figure>
+<figure><img src="img/arb-stiffness.jpg" alt="Rear roll stiffness against suspension roll for springs only and for each of the three holes"><figcaption>Rear roll stiffness with each of the three holes, compared to the springs alone</figcaption></figure>
+<figure><img src="img/arb-use.jpg" alt="Percent of yield against body roll for each of the three holes, with a line at 100 percent"><figcaption>How close the bar is to yield as the car rolls. With the correct setup, the car only rolls up to 1.5°</figcaption></figure>
+</div></section>
+<section id="tabs"><div class="in"><div class="txt"><h2>Inboard suspension pickup tabs</h2><p class="when">UCR-03, built and raced in 2026</p>
+<h3>Problem</h3><p>These tabs hold the suspension to the frame. Peak control arm forces went up 46% from the year before due to kinematics changes.</p>
+<h3>What I did</h3><p>I sized the tabs with lug hand calculations and FEA over more than 40 load cases to find where mass could come out. Each tab is cut flat on the waterjet and slots together like a puzzle.</p>
+<h3>Design for manufacturing and assembly</h3><p>A waterjet can't cut a sharp internal corner, so I added a relief the size of the jet diameter in each one. That way the parts always fit together as intended. I nested the parts in Mastercam to use as little material as possible.</p>
+<h3>Result</h3><p>The tabs carried the higher loads with the lowest safety factor being 1.3, and can take slightly more load for their weight than the year before. The car finished every dynamic event at both 2026 competitions.</p>
+<div class="num"><div><b>+46%</b>peak control arm force</div><div><b>+1.6%</b>load capacity per kg</div></div></div>
+<div class="pics"><figure class="w"><img src="img/tab-shaded.jpg" alt="Exploded rear rocker tab with bolt, washers, two side plates and cross plates"><figcaption>The rear rocker tab, exploded</figcaption></figure>
+<figure class="w"><img src="img/tab-welded.jpg" alt="Steel tab welded to frame tubes with a black locating block still between its plates"><figcaption>The same tab welded to the UCR-03 frame, with my jig still holding it in place</figcaption></figure></div></div></section>
+<section id="jigs"><div class="in"><div class="txt"><h2>Suspension welding jigs</h2><p class="when">UCR-03 and UCR-04, 2025 and 2026</p></div>
+<div class="txt cols"><div><h3>Problem</h3><p>Any misalignment while welding the tabs shifts the suspension points. That moves the kinematics away from their design targets, which changes how the car handles.</p></div>
+<div><h3>What I did</h3><p>I designed jigs from waterjet-cut sheet metal and 3D-printed parts. They held the tabs in place while they were welded to the frame.</p></div></div></div>
+<div class="pics row">
+<figure><img src="img/jigs.jpg" alt="CAD of two slotted plate frames with clamp blocks on their arms, plus two loose locating blocks"><figcaption>The jigs in CAD, all waterjet-cut sheet metal and 3D-printed parts</figcaption></figure>
+<figure><img src="img/jig-towers.jpg" alt="Slotted steel jig towers bolted to a table on both sides of the rear of a welded tube frame"><figcaption>The jig towers in the shop, to the left and right of the frame</figcaption></figure>
+<figure class="b"><img src="img/jig-block.jpg" alt="CAD of the stepped rear rocker jig block with a bolt hole and a curved recess on its face"><figcaption>Rear rocker jig block</figcaption></figure>
+</div></section>
+<section id="cad"><div class="in"><div class="txt"><h2>CAD and moving assemblies</h2><p class="when">SOLIDWORKS, UCR-04, 2026</p>
+<h3>Problem</h3><p>Suspension points keep changing through the design season, and each change in the kinematics or mechanical design can break the mates in a moving assembly.</p>
+<h3>The method I came up with</h3><p>I built a skeleton assembly out of stick parts that are only 3D sketches. It moves through steering and travel like the real suspension. My teammates design each real part around its own skeleton sketch, in their own assemblies.</p>
+<p>I then mate each of their skeleton sketches to the exact same skeleton sketch in the moving assembly, so the part is effectively mated to itself.</p>
+<h3>Why it doesn't break</h3><p>Both copies of a sketch always change together, so their points stay coincident. When a point moves, the mates hold and everyone's parts adapt.</p>
+<h3>Driven by equations</h3><p>Equations define the damper displacement, steering rack position, and the pushrod and tie rod lengths. The points come from the UCR Suspension Tool through VBA macros, which cuts kinematic iterations in CAD from hours of typing in 3D sketch points to just a few minutes.</p></div>
+<div class="pics"><figure class="w"><img src="img/suspension-moving.webp" alt="Suspension corner CAD moving through steering and wheel travel, with the links, pushrod, rocker and damper all following"><figcaption>One mated assembly that moves through steering and suspension travel</figcaption></figure>
+<figure class="w side"><img src="img/skeleton.jpg" alt="Front suspension drawn only as thin lines and points: control arms, tie rods, pushrods, rockers and anti-roll bar"><figcaption>The skeleton behind it, shown for the whole front suspension. Each stick is a 3D sketch that a real part is designed around.</figcaption></figure></div></div></section>
+<section id="rocker"><div class="in"><div class="txt"><h2>Topology optimizing a front rocker</h2><p class="when">UCR-04, 2026 <span class="tag">Work in progress</span></p>
+<h3>Problem</h3><p>The rocker turns pushrod load into damper travel. On UCR-04 it mounts on a spindle in single shear, and in the worst load case, cornering plus a bump, the pivot reacts 9.1 kN.</p>
+<h3>What I did</h3><p>The rocker has to connect to the pushrod, damper, anti-roll bar and our heave brace, which reduces compliance in the system. It also has to clear the frame and everything else around it, so there were many constraints on its shape.</p><p>I solved the loads with our 6x6 quasi-static solver, built the design space in SOLIDWORKS and ran topology optimization in ANSYS, trading mass against stiffness, to see where material is needed. My reactions were all validated to within 5 N of the quasi-static solver's values.</p>
+<h3>Where it is now</h3><p>The loads are validated, which had to come before any cutouts because the optimization is only as good as the loads going into it.</p>
+<h3>Next</h3><p>The biggest constraint is the spindle, along with other projects being developed at the same time. Those have to be finalized before I can make the final iterations of the rocker's geometry. The final rocker will be machined from 7075 aluminum billet, so I'll design the weight-saving cutouts for as few CNC setups as possible.</p>
+<div class="num"><div><b>9.1 kN</b>governing pivot load</div><div><b>&lt; 1%</b>gap between FEA and solver reactions</div></div></div>
+<div class="pics"><figure class="w"><img src="img/rocker-design-space.jpg" alt="CAD of the solid front rocker with its bearing bore, lugs and a raised boss"><figcaption>The front rocker design space on its own</figcaption></figure>
+<figure class="w"><img src="img/rocker-assembly.jpg" alt="CAD of the front rocker on its pivot, joined to a carbon fibre pushrod, a damper and the anti-roll bar link"><figcaption>The rocker in the UCR-04 assembly, with the parts it has to fit around</figcaption></figure></div></div>
+<div class="deck"><div class="pics row">
+<figure><img src="img/topology-0.jpg" alt="Solid rocker design space seen from the bearing side"><figcaption><b>Design space</b> The solid shape the optimization starts from. It uses as much material as possible without interfering with any other components in the space.</figcaption></figure>
+<figure><img src="img/topology-1.jpg" alt="Meshed rocker with some material removed, coloured from blue to yellow"><figcaption><b>First result</b> Half the mass comes out, from 194 g down to 97 g.</figcaption></figure>
+<figure><img src="img/topology-2.jpg" alt="Meshed rocker with deeper pockets, coloured from blue to yellow"><figcaption><b>Lighter</b> 68 g, with deeper pockets between the lugs.</figcaption></figure>
+<figure><img src="img/topology-3.jpg" alt="Meshed rocker reduced to thin struts between the lugs and the bearing bore"><figcaption><b>Lightest so far</b> 54 g, with mostly thin struts left between the lugs and the bore. I'll use this shape as a template for machining the maximum material version, but sound mechanical principles come before the topology result.</figcaption></figure></div></div>
+</section>
+<section id="rocker-results"><div class="in"><div class="txt cols"><div><h2>Front rocker: stiffness against mass</h2></div><div><p>I ran three optimizations in ANSYS, each across five load cases, with mass limits of 50%, 35% and 28% of the solid 194 g design space. Each one looks for the stiffest shape it can at that mass.</p></div><div><p>All three converged, in 19 to 27 iterations. The first half of the mass costs about half the stiffness, but the last cuts cost the most. Going from 68 g to 54 g saves only 14 g, and the rocker flexes 2.6 times as much.</p></div></div></div>
+<div class="pics row runs">
+<figure><img src="img/rocker-run-solid.jpg" alt="Solid rocker design space"><figcaption><b>Solid, 194 g</b> The starting point</figcaption></figure>
+<figure><img src="img/rocker-run-97g.jpg" alt="Optimized rocker with the outer edges trimmed and a window through the bearing hub"><figcaption><b>97 g</b> 52% of the solid stiffness</figcaption></figure>
+<figure><img src="img/rocker-run-68g.jpg" alt="Optimized rocker with deeper pockets between the lugs"><figcaption><b>68 g</b> 31% of the solid stiffness</figcaption></figure>
+<figure><img src="img/rocker-run-54g.jpg" alt="Optimized rocker with thin struts between the lugs and the bearing hub"><figcaption><b>54 g</b> 12% of the solid stiffness</figcaption></figure>
+</div>
+<div class="pics row plots">
+<figure><img src="img/rocker-stiffness.svg" alt="Line chart of stiffness against mass: solid 194 g at 100%, 97 g at 52%, 68 g at 31% and 54 g at 12%"><figcaption>Stiffness against mass for the three results</figcaption></figure>
+
+</div></section>
+</details>
+<details class="group" id="dynamics"><summary><h2>Vehicle dynamics</h2><span>Suspension kinematics and anti-roll bars, the UCR Suspension Tool, and a driver-in-the-loop simulator</span></summary>
+<section id="kinematics"><div class="in"><div class="txt"><h2>Suspension kinematics and anti-roll bars</h2><p class="when">UCR-04, 2026</p>
+<div class="num"><div><b>6.4%</b>mechanical balance range over 9 setups</div><div><b>0.92</b>linear rear motion ratio through 25 mm of bump</div></div></div>
+<div class="txt cols"><div><h3>Problem</h3><p>On UCR-03 the rear motion ratio was regressive in bump. The further the suspension compressed, the softer it got, when we wanted it to stay consistent so the car feels intuitive to drive and the aero platform stays stable. The regressive ratio also contributed to the suspension bottoming out, which was a problem on our bumpy test surfaces. New rules also removed the chassis bracing our front rockers and dampers were packaged around, mandating a full kinematic redesign of the front suspension. I settled on a longitudinal damper configuration.</p></div>
+<div><h3>Constraints</h3><p>Due to budget constraints, the outboard points were fixed to carry over the uprights and wheel hub assembly. The control arms also had to pick up on the chassis nodes we had available. Having both ends limited made it difficult to reach the kinematic targets we wanted.</p></div>
+<div><h3>What I did</h3><p>I used our camber gain targets and aero platform limits to define the car's roll, heave and pitch envelopes. I then optimized the kinematics to stay inside those envelopes, accounting for damper displacement and sag across setups for high-speed and low-speed tracks and for rough and smooth surfaces. The first iterations only gave a 1.8% mechanical balance range with the bar materials and sizes we had available. That led me to consider 7075 aluminum and heat-treated steel, which is covered in <a href="#arb">anti-roll bar material and geometry selection</a>.</p></div>
+<div><h3>Result</h3><p>After countless iterations, the rear motion ratio is now nearly flat in bump, so the rear no longer softens as it compresses. We can also move the car's balance much further by changing bar settings.</p></div></div></div>
+<div class="pics row">
+<figure><img src="img/front-suspension.jpg" alt="CAD of the front suspension without its wheel, showing the upright, brake disc, links, pushrod, rocker, damper and anti-roll bar"><figcaption>Front suspension</figcaption></figure>
+<figure><img src="img/suspension-corner.jpg" alt="CAD of the rear suspension without its wheel, showing the upright, brake disc, links, pushrod, rocker, damper and anti-roll bar"><figcaption>Rear suspension</figcaption></figure>
+<figure class="mr"><img src="img/motion-ratio.png" alt="Line graph of rear motion ratio against heave. UCR-03 drops steeply from 1.7 in droop to 0.93 in bump, while UCR-04 stays close to 0.92"><figcaption>From static ride height to 25 mm of bump, the UCR-03 ratio drops from 1.04 to 0.93. UCR-04 stays at 0.92.</figcaption></figure>
+<figure class="aero"><img src="img/aero-map.jpg" alt="Colour map of full car CLA against front and rear ride height, with a box marking how far the car heaves and pitches from static to braking and acceleration at 110 km/h"><figcaption>Downforce (CLA) against front and rear ride height. The box is our heave and pitch envelope, up to 110 km/h in braking and acceleration.</figcaption></figure>
+</div></section>
+<section id="tool"><div class="in"><div class="txt"><h2>UCR Suspension Tool</h2><p class="when">In-house vehicle dynamics software (VD Tool), built with AI tools, 2026</p>
+<h3>Problem</h3><p>Kinematics, rates, loads and CAD lived in separate programs. Moving one suspension point meant hours of updating each one by hand.</p>
+<h3>What I did</h3><p>I put 3D kinematics, ride and roll rates, anti-roll bars, mechanical balance, aero maps and suspension loads into one program. VBA macros link it to SOLIDWORKS in both directions.</p><p>Every setup runs on a tire model I built from Tire Test Consortium (TTC) data. Vertical stiffness changes with tire pressure, and the lateral and longitudinal friction coefficients change with normal load. This matters because the tires deform so much that they make up a large part of our roll, pitch and heave envelopes.</p><p>It's a portable .exe that anyone on our team can run, designed to be user-friendly.</p>
+<h3>Result</h3><p>I built on my experience with OptimumKinematics and Adams Car, the kinematics software we used before. I validated the tool against both, proving that curves such as motion ratio and camber gain match perfectly.</p><p>Because it's fine-tuned for our car and workflow, it works better for us than those alternatives. It's what we use to design UCR-04, and when a point moves, the kinematics, loads and CAD follow.</p></div>
+<div class="pics"><figure class="w"><img src="img/tool.jpg" alt="UCR-04 3D model with ground clearances beside the front and rear suspension kinematics view"><figcaption>UCalgary Racing VD Tool: UCR-04 kinematic development</figcaption></figure>
+<div class="num"><div><b>&lt; 10 min</b>to create a new car setup for a new track condition</div><div><b>&lt; 5 min</b>to push new geometry to CAD through the <a href="#cad">moving sticks assembly</a>, down from hours</div></div></div></div></section>
+<section id="sim"><div class="in"><div class="txt"><h2>Driver-in-the-loop simulator</h2><p class="when">2025 to 2026, later parts built with AI tools</p>
+<h3>Problem</h3><p>Drivers show up at competition without ever having driven the course, and they only get a few runs.</p>
+<p>We're also in Canada, where snow keeps us from testing the car for much of the winter. That is when we want to train drivers, compare setups and predict the tuning range we'll need at competition. A simulator lets us do all of that without driving the car.</p>
+<h3>What I did</h3><p>I turned the autocross and endurance tracks from Formula Hybrid + Electric in New Hampshire and Formula SAE in Michigan into drivable Assetto Corsa tracks while at competition.</p><p>I also modelled our car, built a VR rig by hand from wood, screws and 3D-printed parts, and checked the sim against data from the real car.</p>
+<h3>Result</h3><p>Four drivers cut their autocross lap times after only 30 practice laps. I also drove autocross and endurance myself, and we placed 3rd of 24 at Formula Hybrid + Electric and 24th of 88 at Formula SAE.</p>
+<div class="num"><div><b>7%</b>average drop in autocross lap time after 30 practice laps</div><div><b>90 min</b>from track walk to a drivable course</div><div><b>2%</b>pylon position error per 50 m</div></div></div>
+<div class="pics"><figure class="w"><img src="img/sim-car.jpg" alt="Detailed model of the number 93 car with sponsor logos and carbon fibre wings on a virtual parking lot with cones"><figcaption>UCR-03 on one of our test lots in Assetto Corsa</figcaption></figure>
+<figure class="w"><img src="img/cockpit.jpg" alt="William in the number 93 car wearing a helmet and race suit"><figcaption>Me in UCR-03 at the FSAE Michigan competition</figcaption></figure></div></div>
+<details class="drop"><summary><h3>LiDAR tracks and the VR rig</h3><span>Scanning the course and building the rig</span></summary>
+<div class="txt cols"><div><h3>LiDAR to track</h3><p>I built a process that lines up LiDAR scans with GPS points and satellite imagery in Blender, then turns them into a drivable Assetto Corsa track within 90 minutes of the track walk. I developed this part before I started using AI tools.</p>
+<p>Cross-referencing all three gives us the most detail we can reasonably get. It's fine enough that data from the real car and the sim look similar, which shows the track represents the real one.</p>
+<p>To check it, we measured the pylon positions in real life and compared them with the track pictured below. The error was 2% per 50 m.</p></div>
+<div><h3>VR rig</h3><p>Drivers practise on a compact, transportable VR rig that I designed and built. We use it in the team trailer at competition.</p><p>VR trains spatial accuracy, so drivers build an intuition for where the track goes before they ever drive it in the real car.</p></div></div>
+<div class="pics row">
+<figure><img src="img/prototype.jpg" alt="Early simulator track strip with cones and a car"><figcaption>Early prototype with cones from LiDAR, using a stand-in car model</figcaption></figure>
+<figure><img src="img/rig-trailer.jpg" alt="Driver in a VR headset using the sim rig inside the team trailer, beside a University of Calgary tool chest"><figcaption>The VR rig in our trailer at competition</figcaption></figure>
+</div></details>
+<details class="drop"><summary><h3>Checking the sim against the car</h3><span>Comparing real UCR-03 logs with Assetto Corsa</span></summary>
+<div class="txt cols"><div><h3>Car model</h3><p>Practice in the sim only helps if the car in it behaves like ours. The model uses our kinematics and is tuned to our measured acceleration and skidpad times.</p><p>We also rebuilt our school parking lot in the sim from a government LiDAR survey, which is accurate to under a metre and captures the elevation in high detail. On the test tracks we set up there, the sim and the real car give very similar lap times.</p></div>
+<div><h3>Comparison app</h3><p>I built a desktop app, with AI tools, that loads logs from the real car and from the sim and shows the same channels side by side: throttle, brake, steering and g.</p></div>
+<div><h3>Result</h3><p>The grip envelopes below are from our parking lot test days. Their similar shape and size shows we're very close to the correct tuning window.</p><p>Further correlation is ongoing.</p></div></div>
+<div class="pics row">
+<figure><img src="img/ggv-plot.jpg" alt="Grip envelope at 45 km/h with the real car in white and Assetto Corsa in red"><figcaption>Grip envelope at 45 km/h, real car in white and sim in red</figcaption></figure>
+<figure><img src="img/sim-ucr04.jpg" alt="Model of the UCR-04 car in bare carbon fibre on the same virtual parking lot"><figcaption>UCR-04 in the simulator, used to inform vehicle dynamics decisions</figcaption></figure>
+<figure class="w"><img src="img/sim-data.jpg" alt="Throttle, brake, steering and g traces from the sim beside traces from the real car"><figcaption>Similar driver inputs and g traces from the sim, left, and the real car, right. Time scales differ.</figcaption></figure>
+</div></details>
+</section>
+</details>
+<section id="more"><div class="in" style="display:block"><h2>More work</h2></div><div class="more">
+<div><img src="img/plotter-lap.jpg" alt="Track map of one lap coloured by speed, from blue at 20 km/h to red at 80 km/h"><h3>UCR Data Plotter</h3><p>You used to need coding skills to plot our car's data, so most of the team couldn't use it. I closed that gap with a desktop app, built with AI tools, that packs gigabytes of logs into megabytes and plots them in seconds. I released it to the whole team, so anyone can open all of the car's data from Kenesto, our PDM software.</p></div>
+<div><img src="img/tilt.jpg" alt="UCR-03 raised at an angle on stands in the shop"><h3>Centre of gravity tilt test</h3><p>Led five members in tilting UCR-03 on scales to check the CAD centre of gravity height against the real car. We measured 276 mm and CAD predicted 270 mm, a 2.2% error.</p></div>
+<div><img src="img/robot.jpg" alt="Finished two-wheeled robot with ultrasonic sensors and servos, with its CAD model inset"><h3>Automated payload transport robot</h3><p>Winter 2025. It follows a line to deliver a payload on its own. I did all the CAD in Fusion 360 and wrote much of the Python code by hand. It runs on a Raspberry Pi.</p></div>
+<div><img src="img/kart.jpg" alt="Kart on track at sunset"><h3>Competitive karting</h3><p>I own, maintain and set up an OTK Tony Kart. I've raced nearly 70 races over three seasons. I log my setup changes and track the trends over time to optimize for lap time.</p></div>
+</div></section>
+</main>
+<footer id="contact"><div><h2>Get in touch</h2><div class="links"><a href="mailto:william.dziadyk@ucalgary.ca">william.dziadyk@ucalgary.ca</a><a href="https://www.linkedin.com/in/william-dziadyk-14462b372/">linkedin.com/in/william-dziadyk-14462b372</a></div></div></footer>
+</body></html>
